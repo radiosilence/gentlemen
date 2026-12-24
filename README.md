@@ -2,7 +2,7 @@
 
 Unofficial browser games for the Netflix series *The Gentlemen*.
 
-https://radiosilence.github.io/gentlemen/
+https://gentlemen.radiosilence.dev/
 
 | Path | Game |
 |---|---|
@@ -55,4 +55,4 @@ mise run serve   # http://localhost:8770
 
 A non-commercial fan project, not affiliated with or endorsed by Netflix, Moonage Pictures, Guy Ritchie or Winning Moves (Top Trumps). Character names belong to their owners. Contains spoilers up to the end of series 2.
 
-Sister sites: [Silo](https://radiosilence.github.io/silo/) · [Slow Horses](https://radiosilence.github.io/slowhorses/)
+Sister sites: [Silo](https://silo.radiosilence.dev/) · [Slow Horses](https://slowhorses.radiosilence.dev/)
